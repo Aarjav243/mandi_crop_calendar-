@@ -1534,3 +1534,8 @@
 {"date": "2026-12-28", "run_date": "2026-12-31", "market_rows": 9440}
 {"date": "2026-12-29", "run_date": "2026-12-31", "market_rows": 9171}
 {"date": "2026-12-30", "run_date": "2026-12-31", "market_rows": 8995}
+{"date": "2026-12-26", "run_date": "2026-12-31", "market_rows": 7321}
+{"date": "2026-12-27", "run_date": "2026-12-31", "market_rows": 4559}
+{"date": "2026-12-28", "run_date": "2026-12-31", "market_rows": 9440}
+{"date": "2026-12-29", "run_date": "2026-12-31", "market_rows": 9171}
+{"date": "2026-12-30", "run_date": "2026-12-31", "market_rows": 9209}
